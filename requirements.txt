@@ -1,0 +1,6 @@
+streamlit>=1.44
+pandas
+openpyxl
+xlrd
+plotly
+supabase>=2.0
