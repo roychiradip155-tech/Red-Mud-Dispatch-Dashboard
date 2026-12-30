@@ -1,0 +1,5 @@
+streamlit[auth]>=1.66.0
+pandas
+openpyxl
+xlrd
+plotly
